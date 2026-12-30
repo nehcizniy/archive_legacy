@@ -1,0 +1,90 @@
+--- Archive.zip/source/glauber_mc.C
++++ Archive_legacy/source/glauber_mc.C
+@@ -15,12 +15,11 @@
+ #include "glauber_mc.h"
+ 
+ //! random numbers from negative binomial distribution
+-ranNBD::ranNBD() : mu(1), k(1), 
+-		   hNBD("hNBD","NBD histogram",101,-0.5,101-0.5), 
+-		   nNBDBins(101) {
++ranNBD::ranNBD() : mu(1), k(1),
++			   hNBD("hNBD","NBD histogram",101,-0.5,101-0.5),
++			   nNBDBins(101) {
+ 
+     nNBDBins = 101;
+-    hNBD = TH1D("hNBD","NBD histogram",nNBDBins,-0.5,nNBDBins-0.5);
+ 
+   init();
+ }
+@@ -80,13 +79,13 @@
+ 
+ // s. Povh, Teilchen und Kerne, p. 75:
+ // charge distribution in the proton: rho(r) = rho(0) exp(- a r) with a = 4.27 1/fm
+-TF1 nucleon::rd = TF1("rd","x**2 * exp(-4.27*x)",0.,15.); 
++TF1 nucleon::rd = TF1("rd","x*x * exp(-4.27*x)",0.,15.);
+ 
+ //TF1 nucleon::rdPS = TF1("rdPS","exp(-0.91*x)*(1.0+pow(x/3.0,2.0))",0.,15.); 
+ 
+ 
+ // charge distribution in the proton: rho(r) = rho(0) exp(- a r) with a = 4.27 1/fm, but modified for quark distributions (D. Perepilitsa)
+-TF1 nucleon::rdDP = TF1("rdDP","x**2 * exp(-4.27*x)*(1.21466-1.888*x+2.03*x*x)*(1.0+1.0/x-0.03/(x*x))*(1.0+0.15*x)",0.001,15.); 
++TF1 nucleon::rdDP = TF1("rdDP","x*x * exp(-4.27*x)*(1.21466-1.888*x+2.03*x*x)*(1.0+1.0/x-0.03/(x*x))*(1.0+0.15*x)",0.001,15.);
+ 
+ //TH1F nucleon::hQTheta = TH1F("hQTheta","quark theta",200,-2.0*pi,2.0*pi);
+ //TH1F nucleon::hQPhi = TH1F("hQPhi","quark phi",200,-2.0*pi,2.0*pi);
+@@ -94,7 +93,7 @@
+ 
+ // a quick test: pion charge distribution (Amendolia et al, Phys. Lett. B 146, 1986)
+ // (dipol fit: rho(r) = rho(0) exp(- a r) with a = 5.40 1/fm)
+-TF1 nucleon::rdpion = TF1("rdpion","x**2 * exp(-5.4042*x)",0.,15.); 
++TF1 nucleon::rdpion = TF1("rdpion","x*x * exp(-5.4042*x)",0.,15.);
+ 
+ // sin-distribution
+ TF1 nucleon::th = TF1("th","sin(x)",0.,pi);
+@@ -276,15 +275,17 @@
+ void nucleus::DefineShape() {
+ 
+   // probability distribution for protons
+-  ws_p = new TF1("fp","x**2/(1+exp((x-[0])/[1]))",0.,20.);
++  ws_p = new TF1(Form("fp_%p", static_cast<void*>(this)),
++                 "x*x/(1+exp((x-[0])/[1]))",0.,20.);
+   ws_p->SetParameters(ws_radius_p,ws_diff_p);
+ 
+   // probability distribution for neutrons
+-  ws_n = new TF1("fn","x**2/(1+exp((x-[0])/[1]))",0.,20.);
++  ws_n = new TF1(Form("fn_%p", static_cast<void*>(this)),
++                 "x*x/(1+exp((x-[0])/[1]))",0.,20.);
+   ws_n->SetParameters(ws_radius_n,ws_diff_n);
+ 
+   // probability distribution of theta
+-  th = new TF1("f2","sin(x)",0.,pi);
++  th = new TF1(Form("f2_%p", static_cast<void*>(this)),"sin(x)",0.,pi);
+ 
+   // For the deuteron: probability distribution for the distance 
+   // between the proton and the neutron.
+@@ -298,8 +299,8 @@
+   double fHulPar1 = 0.228;  // 1/fm
+   double fHulPar2 = 1.18;   // 1/fm
+ 
+-  fDeutDist = new TF1("f3",
+-    "x^2*([0]*[1]*([0]+[1]))/(2*pi*(pow([0]-[1],2)))"
++  fDeutDist = new TF1(Form("f3_%p", static_cast<void*>(this)),
++    "x*x*([0]*[1]*([0]+[1]))/(6.283185307179586*(pow([0]-[1],2)))"
+     "*pow((exp(-[0]*x)-exp(-[1]*x))/x,2)",0.,20.);
+ 
+   fDeutDist->SetParameters(fHulPar1, fHulPar2);
+@@ -1692,7 +1693,8 @@
+       cout << "Event " << icount;
+       cout << " b = " << b;
+       cout << " Npart = " << npart;
+-      cout << " Ncoll = " << ncoll << endl;
++      cout << " Ncoll = " << ncoll;
++      cout << " Nqp = " << npquarkproj_qq+npquarktarg_qq << endl;
+     }
+ 
+   }
+@@ -1712,4 +1714,3 @@
+ }
+ 
+ 
+-

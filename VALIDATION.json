@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "root": "6.38.00",
+  "runs": [
+    {
+      "scenario": "AuAu_15GeV",
+      "accepted_events": 50,
+      "seed": 193001,
+      "root_sha256": "3d5ec267ad4c8113ede9b06a1c93835cc98736956ffca70ef7fd4f5fd098bc25",
+      "status": "PASS"
+    },
+    {
+      "scenario": "AuAu_19GeV",
+      "accepted_events": 50,
+      "seed": 193002,
+      "root_sha256": "ca0de938b0b81b8958c6ba451a2e916a0d4f39df9fe80e0c9ad8ab9ab60dca20",
+      "status": "PASS"
+    },
+    {
+      "scenario": "AuAu_27GeV",
+      "accepted_events": 50,
+      "seed": 193003,
+      "root_sha256": "b9767e2f525ee96eee6f622a278ceeccffed58d8b4df5438e5b7e8ed08bd68a7",
+      "status": "PASS"
+    },
+    {
+      "scenario": "AuAu_39GeV",
+      "accepted_events": 50,
+      "seed": 193004,
+      "root_sha256": "2fab19f6fb3b4851b2cef5fb079cd5e44df7aa09be53275285432c026a17e711",
+      "status": "PASS"
+    },
+    {
+      "scenario": "AuAu_62GeV",
+      "accepted_events": 50,
+      "seed": 193005,
+      "root_sha256": "c914bb2a06355039ada8e1e0b836148f9dd371b0562b34bf1066b49fab0d4981",
+      "status": "PASS"
+    },
+    {
+      "scenario": "AuAu_7GeV",
+      "accepted_events": 50,
+      "seed": 193006,
+      "root_sha256": "7dca4e38b7c0fddbb5512169a2ddd1fb44c9e786eaf517ec8c0029c476eabda1",
+      "status": "PASS"
+    },
+    {
+      "scenario": "CuCu_062GeV",
+      "accepted_events": 50,
+      "seed": 193007,
+      "root_sha256": "d3daddb22253aef41e33e0ded56ef366c2d4104ce2cd27b9fc1ff53c8333addb",
+      "status": "PASS"
+    },
+    {
+      "scenario": "CuCu_200GeV",
+      "accepted_events": 50,
+      "seed": 193008,
+      "root_sha256": "023b359643de7cb7f5128eef6a0dc2c7a80aaa55697debf8acc77d82ae41c818",
+      "status": "PASS"
+    }
+  ],
+  "checks": [
+    "source/header/macro hashes",
+    "library load and original macro execution",
+    "requested QQ event count",
+    "QQ selection",
+    "nucleon/quark participant bounds",
+    "finite impact parameter and response",
+    "existing output refusal",
+    "unsupported scenario refusal"
+  ],
+  "temporary_test_directory": "/tmp/glauber-legacy-check-ils51wda",
+  "package_files": {
+    "PROVENANCE.json": "5e975aaad012599acc11c62989c893eb3af8014655656e6edde56f21cbbb0733",
+    "README.md": "1e80cdacf65c94b5b6cddb7982d09645e91f437af5cb4b825c9657b513424df0",
+    "ZIP_COMPATIBILITY.patch": "b89a805791c4775785c9a73517b221a518b7fd61e6543ccbd46df75286a38efb",
+    "build.C": "c5e24bc424d323c8b5efd67d146b8b6f50fbbd453b2e8da4d85a7ddbe7b30ad6",
+    "build.sh": "d33bad9cde0aa658bea4c4f1517fc9b645b816e804de0ba50e36c6c77f361bd8",
+    "macros/run_AuAu_15GeV.C": "14e67896c132482eed3c4f06feeaac58d7d8eb6a7b0bfef49c23fbab66ce617e",
+    "macros/run_AuAu_19GeV.C": "2a9866f4d92b9260c4ec1da5de83c953587ce3b95cdb48b642ad5c090df7a522",
+    "macros/run_AuAu_27GeV.C": "ed93d8989c603e73dd02e08ee4ef9a57156da841d6643bf5a08b824ffd099647",
+    "macros/run_AuAu_39GeV.C": "d152a9ab7a1d1d36f30352ae878eacb570a0d95d4da3fd73d46727efad1dd2fd",
+    "macros/run_AuAu_62GeV.C": "1b7c7eb46371eef760fe87656b41c2a892cd0b2bcc1926734a821f266bd4c6b8",
+    "macros/run_AuAu_7GeV.C": "f4bbe247b918ff56f626d2177b2a41ee97b4db5c6ac582f7beeca5614870477e",
+    "macros/run_CuCu_062GeV.C": "77e391bdae01a6dbdcb124e0a872b98a56135a1700beaec22c09742e94d904bd",
+    "macros/run_CuCu_200GeV.C": "a09d085f5b3e64a1b84d0bd4b9b12456b932a2865e3bb37ce283493b967dafcb",
+    "root-env.sh": "7424df7338272d09352c9ed6639a8b732869310ac2c39c763cdf253055ad0ddd",
+    "run.sh": "b11d2d292c2f32c70abfc9bf6486f371030badbdabd6fa8391d396a0d7e3b8f6",
+    "run_legacy.C": "7d125f724fb4ef8bcbe6c1a9b6ba33016192b555a60e503846b5284e20e17b30",
+    "source/glauber_mc.C": "a6724a25e6b42fcf4dee38a1d5351432e13ec68d6edf16b87987f403f5cee609",
+    "source/glauber_mc.h": "25ce3c417e203e0c44c0937da1d8b0d549aa735a4983bdfb4b551284136c9ba6",
+    "verify.py": "7c78b75d1e0c663290a9b8a66c06e8a5a12db021e7b79553ac558ec92c09ad0c"
+  },
+  "installation": {
+    "status": "PASS",
+    "directory": "/home/nehcizniy/glauber/Archive_legacy",
+    "rebuilt_at_destination": true,
+    "scenario": "AuAu_15GeV",
+    "accepted_events": 10,
+    "temporary_test_directory": "/tmp/glauber-legacy-installed-53uj4y08",
+    "library_sha256": "5b15fe363950015bf29851848f1810d1444cea8a168974375b6304b4feecd04f"
+  }
+}

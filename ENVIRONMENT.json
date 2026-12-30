@@ -1,0 +1,10 @@
+{
+  "root": "6.38.00",
+  "container_image": "/home/nehcizniy/eic/local/lib/eic_xl-nightly.sif",
+  "resolved_image": "/home/nehcizniy/eic/local/lib/eic_xl-nightly.sif",
+  "container_bytes": 5301329920,
+  "container_mtime_ns": 1765398720000000000,
+  "runtime": "/usr/bin/singularity",
+  "native_root_override": null,
+  "shared_container_not_copied": true
+}

@@ -1,0 +1,157 @@
+{
+  "archive": "/mnt/e/glauber/Archive.zip",
+  "archive_sha256": "defa82d176ce75474cd701379baa60c483765613c48e04077fa204daa4ec19f8",
+  "files": [
+    {
+      "path": "source/glauber_mc.C",
+      "zip_sha256": "8e90c5d2a19f3b9a1fa744c155526b64a49d9e3c868c1967df27eacd97bba5d6",
+      "working_sha256": "a6724a25e6b42fcf4dee38a1d5351432e13ec68d6edf16b87987f403f5cee609",
+      "unchanged": false
+    },
+    {
+      "path": "source/glauber_mc.h",
+      "zip_sha256": "25ce3c417e203e0c44c0937da1d8b0d549aa735a4983bdfb4b551284136c9ba6",
+      "working_sha256": "25ce3c417e203e0c44c0937da1d8b0d549aa735a4983bdfb4b551284136c9ba6",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_AuAu_27GeV.C",
+      "zip_sha256": "ed93d8989c603e73dd02e08ee4ef9a57156da841d6643bf5a08b824ffd099647",
+      "working_sha256": "ed93d8989c603e73dd02e08ee4ef9a57156da841d6643bf5a08b824ffd099647",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_CuCu_200GeV.C",
+      "zip_sha256": "a09d085f5b3e64a1b84d0bd4b9b12456b932a2865e3bb37ce283493b967dafcb",
+      "working_sha256": "a09d085f5b3e64a1b84d0bd4b9b12456b932a2865e3bb37ce283493b967dafcb",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_AuAu_39GeV.C",
+      "zip_sha256": "d152a9ab7a1d1d36f30352ae878eacb570a0d95d4da3fd73d46727efad1dd2fd",
+      "working_sha256": "d152a9ab7a1d1d36f30352ae878eacb570a0d95d4da3fd73d46727efad1dd2fd",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_AuAu_7GeV.C",
+      "zip_sha256": "f4bbe247b918ff56f626d2177b2a41ee97b4db5c6ac582f7beeca5614870477e",
+      "working_sha256": "f4bbe247b918ff56f626d2177b2a41ee97b4db5c6ac582f7beeca5614870477e",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_AuAu_15GeV.C",
+      "zip_sha256": "14e67896c132482eed3c4f06feeaac58d7d8eb6a7b0bfef49c23fbab66ce617e",
+      "working_sha256": "14e67896c132482eed3c4f06feeaac58d7d8eb6a7b0bfef49c23fbab66ce617e",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_AuAu_62GeV.C",
+      "zip_sha256": "1b7c7eb46371eef760fe87656b41c2a892cd0b2bcc1926734a821f266bd4c6b8",
+      "working_sha256": "1b7c7eb46371eef760fe87656b41c2a892cd0b2bcc1926734a821f266bd4c6b8",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_AuAu_19GeV.C",
+      "zip_sha256": "2a9866f4d92b9260c4ec1da5de83c953587ce3b95cdb48b642ad5c090df7a522",
+      "working_sha256": "2a9866f4d92b9260c4ec1da5de83c953587ce3b95cdb48b642ad5c090df7a522",
+      "unchanged": true
+    },
+    {
+      "path": "macros/run_CuCu_062GeV.C",
+      "zip_sha256": "77e391bdae01a6dbdcb124e0a872b98a56135a1700beaec22c09742e94d904bd",
+      "working_sha256": "77e391bdae01a6dbdcb124e0a872b98a56135a1700beaec22c09742e94d904bd",
+      "unchanged": true
+    }
+  ],
+  "supported_scenarios": [
+    "AuAu_15GeV",
+    "AuAu_19GeV",
+    "AuAu_27GeV",
+    "AuAu_39GeV",
+    "AuAu_62GeV",
+    "AuAu_7GeV",
+    "CuCu_062GeV",
+    "CuCu_200GeV"
+  ],
+  "omitted_zip_members": [
+    {
+      "path": "macros/GetEccenNpart.C",
+      "reason": "Post-processing requires external efficiency/systematics inputs absent from Archive.zip"
+    },
+    {
+      "path": "macros/run_dAu_200GeV.C",
+      "reason": "Requires a different model library absent from Archive.zip; no model substitution"
+    },
+    {
+      "path": "macros/dostuff.cxx",
+      "reason": "Post-processing requires external efficiency/systematics inputs absent from Archive.zip"
+    },
+    {
+      "path": "macros/run_HeAu_200GeV.C",
+      "reason": "Requires a different model library absent from Archive.zip; no model substitution"
+    },
+    {
+      "path": "macros/run_CuAu_200GeV.C",
+      "reason": "Requires a different model library absent from Archive.zip; no model substitution"
+    },
+    {
+      "path": "macros/CVS/Repository",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "macros/CVS/Entries",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "macros/CVS/Root",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "source/configure.in",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "source/Makefile.am",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "source/autogen.sh",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "source/CVS/Repository",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "source/CVS/Entries",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    },
+    {
+      "path": "source/CVS/Root",
+      "reason": "Historical build/CVS metadata; replaced by standalone ROOT ACLiC build"
+    }
+  ],
+  "working_source_origin": "AuAu_UU_200GeV_simulation/archive_glauber_mc.C with canonical header include restored",
+  "source_changes": [
+    "Remove duplicate NBD histogram construction",
+    "Use ROOT 6 compatible x*x formulas",
+    "Give nucleus TF1 objects unique names",
+    "Use numerical 2*pi in the Hulthen formula",
+    "Print Nqp in progress output"
+  ],
+  "legacy_semantics": [
+    "Spherical Woods-Saxon nuclei",
+    "Archived empirical recentered three-quark profile and ROOT absolute-value behavior",
+    "Archived fixed parent-pair cutoff",
+    "Archived finite NBD histogram and rounding RNG",
+    "QQ-selected accepted events in gl tree"
+  ],
+  "runtime_changes": [
+    "Preload the library before interpreting the original run macro",
+    "Override only event count, progress interval, global seed and output path",
+    "Initialize attempted-event bookkeeping counter fNeventCount to zero",
+    "Refuse existing output files"
+  ],
+  "upstream_cvs_repository": "offline/analysis/ppg174/glauberQuark/source",
+  "upstream_cvs_entries": "/Makefile.am/1.1/Tue Dec 15 19:28:25 2015//\n/autogen.sh/1.1/Tue Dec 15 19:28:25 2015//\n/configure.in/1.1/Tue Dec 15 19:28:25 2015//\n/glauber_mc.C/1.1/Tue Dec 15 19:28:25 2015//\n/glauber_mc.h/1.1/Tue Dec 15 19:28:25 2015//\nD\n"
+}

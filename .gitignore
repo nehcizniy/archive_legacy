@@ -1,0 +1,12 @@
+# Generated ROOT library, dictionaries, and output samples
+/install/
+/output/
+*.root
+*.so
+*.pcm
+*_C.d
+*.log
+__pycache__/
+*.py[cod]
+*Zone.Identifier
+.DS_Store
